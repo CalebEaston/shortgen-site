@@ -1,0 +1,15 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #040604; color: #a6c4ab; font: 16px/1.65 ui-monospace, "JetBrains Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace; }
+main { max-width: 74ch; margin: 0 auto; padding: 48px 22px 72px; }
+h1, h2 { color: #8af0b0; font-weight: 500; line-height: 1.3; }
+h1 { font-size: 26px; margin: 0 0 6px; }
+h2 { font-size: 17px; margin: 36px 0 8px; }
+p, ul { margin: 10px 0; }
+ul { padding-left: 22px; }
+a { color: #3ecf78; }
+nav { display: flex; flex-wrap: wrap; gap: 20px; padding-bottom: 18px; margin-bottom: 34px; border-bottom: 1px solid #142017; }
+nav a { text-decoration: none; }
+nav a:first-child { color: #8af0b0; margin-right: auto; }
+.dim, footer { color: #58755d; font-size: 14px; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #142017; }
